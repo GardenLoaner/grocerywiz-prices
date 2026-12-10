@@ -22,20 +22,20 @@
    "sha256": "74514756860ab302c2900b7396d1dac20abfed9d7d371e78868f0456cf21759f"
   },
   {
-   "bytes": 2042004,
+   "bytes": 2036035,
    "kind": "retailer",
-   "path": "chunks/1b3f5d312a0639db1c4b9723eb72f1c42e3bcdae811ab1cbda62759245f3dcb3.json",
-   "record_count": 2784,
+   "path": "chunks/3aeb5e9689e2f18c068d54ede53da18d65dad44da74f9b656da83562f3bade65.json",
+   "record_count": 2773,
    "retailer_id": "aldi",
-   "sha256": "1b3f5d312a0639db1c4b9723eb72f1c42e3bcdae811ab1cbda62759245f3dcb3"
+   "sha256": "3aeb5e9689e2f18c068d54ede53da18d65dad44da74f9b656da83562f3bade65"
   },
   {
-   "bytes": 378851,
+   "bytes": 388434,
    "kind": "retailer",
-   "path": "chunks/dc38817f710476a8e1e8fdf0d38b40032ba9532ad18eb8ac28c2d76f94cf327a.json",
-   "record_count": 973,
+   "path": "chunks/058ec0a7148059054cd5134fb3c98629a69650f07a4ead9dc0c6dc19b74b1749.json",
+   "record_count": 984,
    "retailer_id": "lidl",
-   "sha256": "dc38817f710476a8e1e8fdf0d38b40032ba9532ad18eb8ac28c2d76f94cf327a"
+   "sha256": "058ec0a7148059054cd5134fb3c98629a69650f07a4ead9dc0c6dc19b74b1749"
   },
   {
    "bytes": 392452,
@@ -46,18 +46,18 @@
    "sha256": "998892edaa386ced938711ecb1bbb64df3fc1bce9513d94667fd23691a9f8840"
   },
   {
-   "bytes": 16307,
+   "bytes": 33370,
    "kind": "retailer",
-   "path": "chunks/6eb99b9311431d109da9de8557b9dacbc0fcc690354a81cc8dc91def1081d81d.json",
-   "record_count": 28,
+   "path": "chunks/d4dc972685dd84310e84e1c6a638960e801532c4fed683dc35d7012387844f55.json",
+   "record_count": 56,
    "retailer_id": "spar",
-   "sha256": "6eb99b9311431d109da9de8557b9dacbc0fcc690354a81cc8dc91def1081d81d"
+   "sha256": "d4dc972685dd84310e84e1c6a638960e801532c4fed683dc35d7012387844f55"
   }
  ],
  "development_fixture": false,
  "generator": "grocerywiz-ingest 0.1",
  "max_age_hours": 48,
- "published_at": "2026-12-09T06:30:05+01:00",
+ "published_at": "2026-12-10T06:30:05+01:00",
  "region": {
   "center": {
    "lat": 47.3769,
@@ -71,12 +71,12 @@
  },
  "regular_max_age_hours": 168,
  "schema_version": 1,
- "snapshot_id": "ch-zh-2026-12-09-8a9c888659cc",
+ "snapshot_id": "ch-zh-2026-12-10-aece579b2dfb",
  "sources": [
   {
    "coverage": "catalogue",
    "detail": "parse: migipedia: no usable Zürich regular prices",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "migros",
    "status": "failed"
@@ -90,26 +90,26 @@
   },
   {
    "coverage": "catalogue",
-   "detail": "2690 products, 9 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
-   "last_verified_at": "2026-12-03T06:30:05+01:00",
-   "record_count": 2784,
+   "detail": "2747 products, 9 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
+   "last_verified_at": "2026-12-04T06:30:03+01:00",
+   "record_count": 2773,
    "retailer_id": "aldi",
    "status": "ok"
   },
   {
    "coverage": "catalogue",
-   "detail": "950 products, 36 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
-   "last_verified_at": "2026-12-03T06:30:05+01:00",
-   "record_count": 973,
+   "detail": "869 products, 63 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
+   "last_verified_at": "2026-12-04T06:30:03+01:00",
+   "record_count": 984,
    "retailer_id": "lidl",
    "status": "ok"
   },
   {
    "coverage": "offers_only",
    "detail": "suspicious result: 0 usable products, expected at least 40",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "denner",
    "status": "failed"
@@ -117,8 +117,8 @@
   {
    "coverage": "catalogue",
    "detail": "727 products, 0 quarantined; partial enumeration; unseen records retain original verification; Volgshop discovered=702; detail queue=15; enrichment backlog=0; listing pages=36 (cap 38)",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
-   "last_verified_at": "2026-12-09T06:30:05+01:00",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
+   "last_verified_at": "2026-12-10T06:30:05+01:00",
    "record_count": 727,
    "retailer_id": "volg",
    "status": "ok"
@@ -126,9 +126,9 @@
   {
    "coverage": "offers_only",
    "detail": "28 products, 0 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-09T06:30:05+01:00",
+   "last_attempt_at": "2026-12-10T06:30:05+01:00",
    "last_verified_at": "2026-12-09T06:30:05+01:00",
-   "record_count": 28,
+   "record_count": 56,
    "retailer_id": "spar",
    "status": "ok"
   }
