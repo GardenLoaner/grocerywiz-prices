@@ -22,28 +22,28 @@
    "sha256": "74514756860ab302c2900b7396d1dac20abfed9d7d371e78868f0456cf21759f"
   },
   {
-   "bytes": 1963116,
+   "bytes": 1962656,
    "kind": "retailer",
-   "path": "chunks/b8a22b0f75d46fc8df2844b7ee132f480978298f9bf61209f1b2a5d0d6c1fb2f.json",
+   "path": "chunks/462a0bbb004891cb275a8ed1b830191f07353fba7803e7883176c492d0d9d17c.json",
    "record_count": 2666,
    "retailer_id": "aldi",
-   "sha256": "b8a22b0f75d46fc8df2844b7ee132f480978298f9bf61209f1b2a5d0d6c1fb2f"
+   "sha256": "462a0bbb004891cb275a8ed1b830191f07353fba7803e7883176c492d0d9d17c"
   },
   {
-   "bytes": 341903,
+   "bytes": 341211,
    "kind": "retailer",
-   "path": "chunks/ac9320d127b88befcef090b8faf829c0bfcd972240f8ca134c1de50d302fdee8.json",
-   "record_count": 908,
+   "path": "chunks/ea5c68daf14fe9cdf61b97f78804d3bdd8311ea44d9d586ee17482390ae021d5.json",
+   "record_count": 906,
    "retailer_id": "lidl",
-   "sha256": "ac9320d127b88befcef090b8faf829c0bfcd972240f8ca134c1de50d302fdee8"
+   "sha256": "ea5c68daf14fe9cdf61b97f78804d3bdd8311ea44d9d586ee17482390ae021d5"
   },
   {
    "bytes": 424059,
    "kind": "retailer",
-   "path": "chunks/bab4d9d09a759fb89d2d0785d21eff76960cf0ee0d9a311bd4d5cd7f029ef541.json",
+   "path": "chunks/1460a72b64dc416c63b14c9961cfded17b894b336f8f08c304c7aa12957f6974.json",
    "record_count": 729,
    "retailer_id": "volg",
-   "sha256": "bab4d9d09a759fb89d2d0785d21eff76960cf0ee0d9a311bd4d5cd7f029ef541"
+   "sha256": "1460a72b64dc416c63b14c9961cfded17b894b336f8f08c304c7aa12957f6974"
   },
   {
    "bytes": 16120,
@@ -57,7 +57,7 @@
  "development_fixture": false,
  "generator": "grocerywiz-ingest 0.1",
  "max_age_hours": 48,
- "published_at": "2026-12-18T06:30:05+01:00",
+ "published_at": "2026-12-19T06:30:05+01:00",
  "region": {
   "center": {
    "lat": 47.3769,
@@ -71,12 +71,12 @@
  },
  "regular_max_age_hours": 168,
  "schema_version": 1,
- "snapshot_id": "ch-zh-2026-12-18-4445a2a0a8c7",
+ "snapshot_id": "ch-zh-2026-12-19-08df23d20d69",
  "sources": [
   {
    "coverage": "catalogue",
    "detail": "parse: migipedia: no usable Zürich regular prices",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "migros",
    "status": "failed"
@@ -91,7 +91,7 @@
   {
    "coverage": "catalogue",
    "detail": "2657 products, 10 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
    "last_verified_at": "2026-12-13T06:30:05+01:00",
    "record_count": 2666,
    "retailer_id": "aldi",
@@ -100,24 +100,24 @@
   {
    "coverage": "catalogue",
    "detail": "879 products, 54 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
-   "last_verified_at": "2026-12-12T06:30:05+01:00",
-   "record_count": 908,
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
+   "last_verified_at": "2026-12-14T06:30:05+01:00",
+   "record_count": 906,
    "retailer_id": "lidl",
    "status": "ok"
   },
   {
    "coverage": "offers_only",
    "detail": "suspicious result: 0 usable products, expected at least 40",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "denner",
    "status": "failed"
   },
   {
    "coverage": "catalogue",
-   "detail": "727 products, 0 quarantined; partial enumeration; unseen records retain original verification; Volgshop discovered=702; detail queue=14; enrichment backlog=0; listing pages=36 (cap 38); endpoint failures: shop_detail: https://www.volgshop.ch/product/smoking-king-size-blue-33-blatt/: gave up after 3 attempts (HTTP 500); shop_detail: https://www.volgshop.ch/product/coral-fluessig-optimal-color-25wg-1-25l/: gave up after 3 attempts (HTTP 500); shop_detail: https://www.volgshop.ch/product/perwoll-wooldelicates-27wg-1-350l/: gave up after 3 attempts (HTTP 500); shop_detail: https://www.volgshop.ch/product/ariel-fluessig-color-25wg-1-125l/: gave up after 3 attempts (HTTP 500)",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
+   "detail": "727 products, 0 quarantined; partial enumeration; unseen records retain original verification; Volgshop discovered=702; detail queue=14; enrichment backlog=0; listing pages=36 (cap 38)",
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
    "last_verified_at": "2026-12-17T06:30:06+01:00",
    "record_count": 729,
    "retailer_id": "volg",
@@ -126,8 +126,8 @@
   {
    "coverage": "offers_only",
    "detail": "28 products, 0 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-18T06:30:05+01:00",
-   "last_verified_at": "2026-12-18T06:30:05+01:00",
+   "last_attempt_at": "2026-12-19T06:30:05+01:00",
+   "last_verified_at": "2026-12-19T06:30:05+01:00",
    "record_count": 28,
    "retailer_id": "spar",
    "status": "ok"
