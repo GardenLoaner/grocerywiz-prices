@@ -22,42 +22,42 @@
    "sha256": "74514756860ab302c2900b7396d1dac20abfed9d7d371e78868f0456cf21759f"
   },
   {
-   "bytes": 1969100,
+   "bytes": 1980001,
    "kind": "retailer",
-   "path": "chunks/b2019c1e022e9b06b35fc28202efb4102443b6128680039fa2e01bf105c5ce16.json",
-   "record_count": 2687,
+   "path": "chunks/e850c89b0242683be745da41e59ce7775efac59a9244b2ec9d5a519cf59ea123.json",
+   "record_count": 2706,
    "retailer_id": "aldi",
-   "sha256": "b2019c1e022e9b06b35fc28202efb4102443b6128680039fa2e01bf105c5ce16"
+   "sha256": "e850c89b0242683be745da41e59ce7775efac59a9244b2ec9d5a519cf59ea123"
   },
   {
-   "bytes": 325820,
+   "bytes": 353024,
    "kind": "retailer",
-   "path": "chunks/514c9a0753fa0e0b7550913ec68fd974349112bcada456e2e051747d3cac0b09.json",
-   "record_count": 870,
+   "path": "chunks/cb77ea49b842b01cc19f429538844a33d45e9822fef13f00900dfc22f5be8890.json",
+   "record_count": 926,
    "retailer_id": "lidl",
-   "sha256": "514c9a0753fa0e0b7550913ec68fd974349112bcada456e2e051747d3cac0b09"
+   "sha256": "cb77ea49b842b01cc19f429538844a33d45e9822fef13f00900dfc22f5be8890"
   },
   {
-   "bytes": 424166,
+   "bytes": 378409,
    "kind": "retailer",
-   "path": "chunks/04025bc4ec9372b611bfa7e87f8ab654001dc43b22cb69d48039f45ae57f8577.json",
-   "record_count": 729,
+   "path": "chunks/03ba35d87b23c5e95a3d9dbedebfd76d093f5f5d5f7d642249e1e76fd9377c84.json",
+   "record_count": 702,
    "retailer_id": "volg",
-   "sha256": "04025bc4ec9372b611bfa7e87f8ab654001dc43b22cb69d48039f45ae57f8577"
+   "sha256": "03ba35d87b23c5e95a3d9dbedebfd76d093f5f5d5f7d642249e1e76fd9377c84"
   },
   {
-   "bytes": 31958,
+   "bytes": 14736,
    "kind": "retailer",
-   "path": "chunks/26632d7164843c019aac1ae53cd77b72a188fa8002a044b36dcbb2aa50d08450.json",
-   "record_count": 56,
+   "path": "chunks/e909bfcc347b01cc1ab94949253225bf7357e18f8d6265a88953073958b2591a.json",
+   "record_count": 28,
    "retailer_id": "spar",
-   "sha256": "26632d7164843c019aac1ae53cd77b72a188fa8002a044b36dcbb2aa50d08450"
+   "sha256": "e909bfcc347b01cc1ab94949253225bf7357e18f8d6265a88953073958b2591a"
   }
  ],
  "development_fixture": false,
  "generator": "grocerywiz-ingest 0.1",
  "max_age_hours": 48,
- "published_at": "2026-12-24T06:30:05+01:00",
+ "published_at": "2026-12-25T06:30:05+01:00",
  "region": {
   "center": {
    "lat": 47.3769,
@@ -71,12 +71,12 @@
  },
  "regular_max_age_hours": 168,
  "schema_version": 1,
- "snapshot_id": "ch-zh-2026-12-24-69ca6d09f8ae",
+ "snapshot_id": "ch-zh-2026-12-25-13b1c5aa27e6",
  "sources": [
   {
    "coverage": "catalogue",
    "detail": "parse: migipedia: no usable Zürich regular prices",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "migros",
    "status": "failed"
@@ -90,45 +90,45 @@
   },
   {
    "coverage": "catalogue",
-   "detail": "2672 products, 10 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
+   "detail": "2691 products, 10 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
    "last_verified_at": "2026-12-19T06:30:05+01:00",
-   "record_count": 2687,
+   "record_count": 2706,
    "retailer_id": "aldi",
    "status": "ok"
   },
   {
    "coverage": "catalogue",
-   "detail": "863 products, 63 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
-   "last_verified_at": "2026-12-17T06:30:06+01:00",
-   "record_count": 870,
+   "detail": "884 products, 30 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_verified_at": "2026-12-24T06:30:05+01:00",
+   "record_count": 926,
    "retailer_id": "lidl",
    "status": "ok"
   },
   {
    "coverage": "offers_only",
    "detail": "suspicious result: 0 usable products, expected at least 40",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "denner",
    "status": "failed"
   },
   {
    "coverage": "catalogue",
-   "detail": "policy: volg: robots.txt disallows https://www.volgshop.ch/shop/",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
-   "last_verified_at": "2026-12-17T06:30:06+01:00",
-   "record_count": 729,
+   "detail": "policy: volg: robots.txt disallows https://www.volg.ch/sortiment/wochenaktionen/",
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_verified_at": "2026-12-23T06:30:05+01:00",
+   "record_count": 702,
    "retailer_id": "volg",
    "status": "restricted"
   },
   {
    "coverage": "offers_only",
    "detail": "28 products, 0 quarantined; partial enumeration; unseen records retain original verification; endpoint failures: flyer: https://angebote.spar.ch/flugblatt/2026/spar-angebote-kw52-2026/ returned HTTP 404",
-   "last_attempt_at": "2026-12-24T06:30:05+01:00",
-   "last_verified_at": "2026-12-23T06:30:05+01:00",
-   "record_count": 56,
+   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_verified_at": "2026-12-25T06:30:05+01:00",
+   "record_count": 28,
    "retailer_id": "spar",
    "status": "ok"
   }
