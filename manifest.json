@@ -22,20 +22,20 @@
    "sha256": "74514756860ab302c2900b7396d1dac20abfed9d7d371e78868f0456cf21759f"
   },
   {
-   "bytes": 1980001,
+   "bytes": 1979662,
    "kind": "retailer",
-   "path": "chunks/e850c89b0242683be745da41e59ce7775efac59a9244b2ec9d5a519cf59ea123.json",
+   "path": "chunks/b86ebbd931ea7e2c9fc9fa1a66700ba3c2b955ba5e1e7242256d5c58a14dac92.json",
    "record_count": 2706,
    "retailer_id": "aldi",
-   "sha256": "e850c89b0242683be745da41e59ce7775efac59a9244b2ec9d5a519cf59ea123"
+   "sha256": "b86ebbd931ea7e2c9fc9fa1a66700ba3c2b955ba5e1e7242256d5c58a14dac92"
   },
   {
-   "bytes": 353024,
+   "bytes": 353654,
    "kind": "retailer",
-   "path": "chunks/cb77ea49b842b01cc19f429538844a33d45e9822fef13f00900dfc22f5be8890.json",
+   "path": "chunks/0a889f517a4f8543247a128f1ee79c7d6ef68c27c5baf688ac4ffca4b1061a5d.json",
    "record_count": 926,
    "retailer_id": "lidl",
-   "sha256": "cb77ea49b842b01cc19f429538844a33d45e9822fef13f00900dfc22f5be8890"
+   "sha256": "0a889f517a4f8543247a128f1ee79c7d6ef68c27c5baf688ac4ffca4b1061a5d"
   },
   {
    "bytes": 378409,
@@ -57,7 +57,7 @@
  "development_fixture": false,
  "generator": "grocerywiz-ingest 0.1",
  "max_age_hours": 48,
- "published_at": "2026-12-25T06:30:05+01:00",
+ "published_at": "2026-12-26T06:30:04+01:00",
  "region": {
   "center": {
    "lat": 47.3769,
@@ -71,12 +71,12 @@
  },
  "regular_max_age_hours": 168,
  "schema_version": 1,
- "snapshot_id": "ch-zh-2026-12-25-13b1c5aa27e6",
+ "snapshot_id": "ch-zh-2026-12-26-8d4a7cbece72",
  "sources": [
   {
    "coverage": "catalogue",
    "detail": "parse: migipedia: no usable Zürich regular prices",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
    "record_count": 0,
    "retailer_id": "migros",
    "status": "failed"
@@ -91,7 +91,7 @@
   {
    "coverage": "catalogue",
    "detail": "2691 products, 10 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
    "last_verified_at": "2026-12-19T06:30:05+01:00",
    "record_count": 2706,
    "retailer_id": "aldi",
@@ -99,8 +99,8 @@
   },
   {
    "coverage": "catalogue",
-   "detail": "884 products, 30 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "detail": "888 products, 29 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
    "last_verified_at": "2026-12-24T06:30:05+01:00",
    "record_count": 926,
    "retailer_id": "lidl",
@@ -109,7 +109,7 @@
   {
    "coverage": "offers_only",
    "detail": "suspicious result: 0 usable products, expected at least 40",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
    "record_count": 0,
    "retailer_id": "denner",
    "status": "failed"
@@ -117,7 +117,7 @@
   {
    "coverage": "catalogue",
    "detail": "policy: volg: robots.txt disallows https://www.volg.ch/sortiment/wochenaktionen/",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
    "last_verified_at": "2026-12-23T06:30:05+01:00",
    "record_count": 702,
    "retailer_id": "volg",
@@ -126,8 +126,8 @@
   {
    "coverage": "offers_only",
    "detail": "28 products, 0 quarantined; partial enumeration; unseen records retain original verification; endpoint failures: flyer: https://angebote.spar.ch/flugblatt/2026/spar-angebote-kw52-2026/ returned HTTP 404",
-   "last_attempt_at": "2026-12-25T06:30:05+01:00",
-   "last_verified_at": "2026-12-25T06:30:05+01:00",
+   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "last_verified_at": "2026-12-26T06:30:04+01:00",
    "record_count": 28,
    "retailer_id": "spar",
    "status": "ok"
