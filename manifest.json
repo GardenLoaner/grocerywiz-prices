@@ -22,20 +22,20 @@
    "sha256": "74514756860ab302c2900b7396d1dac20abfed9d7d371e78868f0456cf21759f"
   },
   {
-   "bytes": 1979662,
+   "bytes": 1978933,
    "kind": "retailer",
-   "path": "chunks/b86ebbd931ea7e2c9fc9fa1a66700ba3c2b955ba5e1e7242256d5c58a14dac92.json",
-   "record_count": 2706,
+   "path": "chunks/5c4f00ecdb6da1a273bc8d66720dbcfb7817d37be78f82b0786b833a619f783a.json",
+   "record_count": 2705,
    "retailer_id": "aldi",
-   "sha256": "b86ebbd931ea7e2c9fc9fa1a66700ba3c2b955ba5e1e7242256d5c58a14dac92"
+   "sha256": "5c4f00ecdb6da1a273bc8d66720dbcfb7817d37be78f82b0786b833a619f783a"
   },
   {
-   "bytes": 353654,
+   "bytes": 364167,
    "kind": "retailer",
-   "path": "chunks/0a889f517a4f8543247a128f1ee79c7d6ef68c27c5baf688ac4ffca4b1061a5d.json",
-   "record_count": 926,
+   "path": "chunks/81df69302622dc049f1749bd846cb3e597a8783e41429740be5d6b88a4a646be.json",
+   "record_count": 940,
    "retailer_id": "lidl",
-   "sha256": "0a889f517a4f8543247a128f1ee79c7d6ef68c27c5baf688ac4ffca4b1061a5d"
+   "sha256": "81df69302622dc049f1749bd846cb3e597a8783e41429740be5d6b88a4a646be"
   },
   {
    "bytes": 378409,
@@ -57,7 +57,7 @@
  "development_fixture": false,
  "generator": "grocerywiz-ingest 0.1",
  "max_age_hours": 48,
- "published_at": "2026-12-26T06:30:04+01:00",
+ "published_at": "2026-12-27T06:30:05+01:00",
  "region": {
   "center": {
    "lat": 47.3769,
@@ -71,12 +71,12 @@
  },
  "regular_max_age_hours": 168,
  "schema_version": 1,
- "snapshot_id": "ch-zh-2026-12-26-8d4a7cbece72",
+ "snapshot_id": "ch-zh-2026-12-27-b62afde12a83",
  "sources": [
   {
    "coverage": "catalogue",
    "detail": "parse: migipedia: no usable Zürich regular prices",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "migros",
    "status": "failed"
@@ -90,26 +90,26 @@
   },
   {
    "coverage": "catalogue",
-   "detail": "2691 products, 10 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
-   "last_verified_at": "2026-12-19T06:30:05+01:00",
-   "record_count": 2706,
+   "detail": "2599 products, 10 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
+   "last_verified_at": "2026-12-22T06:30:05+01:00",
+   "record_count": 2705,
    "retailer_id": "aldi",
    "status": "ok"
   },
   {
    "coverage": "catalogue",
-   "detail": "888 products, 29 quarantined; partial enumeration; unseen records retain original verification",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "detail": "898 products, 25 quarantined; partial enumeration; unseen records retain original verification",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
    "last_verified_at": "2026-12-24T06:30:05+01:00",
-   "record_count": 926,
+   "record_count": 940,
    "retailer_id": "lidl",
    "status": "ok"
   },
   {
    "coverage": "offers_only",
    "detail": "suspicious result: 0 usable products, expected at least 40",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
    "record_count": 0,
    "retailer_id": "denner",
    "status": "failed"
@@ -117,7 +117,7 @@
   {
    "coverage": "catalogue",
    "detail": "policy: volg: robots.txt disallows https://www.volg.ch/sortiment/wochenaktionen/",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
    "last_verified_at": "2026-12-23T06:30:05+01:00",
    "record_count": 702,
    "retailer_id": "volg",
@@ -125,12 +125,12 @@
   },
   {
    "coverage": "offers_only",
-   "detail": "28 products, 0 quarantined; partial enumeration; unseen records retain original verification; endpoint failures: flyer: https://angebote.spar.ch/flugblatt/2026/spar-angebote-kw52-2026/ returned HTTP 404",
-   "last_attempt_at": "2026-12-26T06:30:04+01:00",
+   "detail": "parse: spar: no offer detail pages to parse (sitemap route gave none)",
+   "last_attempt_at": "2026-12-27T06:30:05+01:00",
    "last_verified_at": "2026-12-26T06:30:04+01:00",
    "record_count": 28,
    "retailer_id": "spar",
-   "status": "ok"
+   "status": "failed"
   }
  ]
 }
